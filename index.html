@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbearia Elite</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <h1>BARBEARIA ELITE</h1>
+    </div>
+
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#agendamento">Agendar</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="overlay">
+      <h2>Seu estilo começa aqui</h2>
+      <p>Cortes profissionais e atendimento premium</p>
+
+      <a href="#agendamento" class="btn">
+        Agendar Agora
+      </a>
+    </div>
+  </section>
+
+  <section class="servicos" id="servicos">
+
+    <h2>Nossos Serviços</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Corte de cabelo</h3>
+        <p>Estilo moderno e alinhado</p>
+        <span>R$ 15</span>
+      </div>
+     <div class="card">
+        <h3>Corte + Barba</h3>
+        <p>Estilo e alinhado</p>
+        <span>R$ 25</span>
+     </div>
+
+      <div class="card">
+        <h3>Barba</h3>
+        <p>Acabamento completo</p>
+        <span>R$ 10</span>
+      </div>
+
+      <div class="card">
+        <h3>Combo Corte + Barba + Sobreancelha</h3>
+        <p>Visual completo</p>
+        <span>R$ 50</span>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="agendamento" id="agendamento">
+
+    <h2>Agendar Horário</h2>
+
+    <form id="formAgendamento">
+
+      <input type="text" placeholder="Seu Nome" id="nome" required>
+
+      <select id="servico">
+        <option>Corte + Barba - R$25</option>
+        <option>Corte de cabelo - R$15</option>
+        <option>Barba - R$10</option>
+        <option>Combo Corte + Barba + Sobrancelha - R$50</option>
+      </select>
+
+      <select id="barbeiro">
+        <option>Jhon</option>
+        <option>André</option>
+      </select>
+
+      <input type="date" id="data" required>
+
+      <input type="time" id="hora" required>
+
+      <button type="submit">
+        Confirmar Agendamento
+      </button>
+
+    </form>
+
+    <div id="resultado"></div>
+
+  </section>
+
+  <footer>
+    <p>©️ 2026 Barbearia Elite - Todos os direitos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
